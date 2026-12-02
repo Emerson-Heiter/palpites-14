@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emerson-heiter.github.io/palpites-14/sitemap.xml
