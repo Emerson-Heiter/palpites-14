@@ -1,7 +1,16 @@
 :root{color-scheme:light dark;--fraco:#6b6b6b;--linha:#8884;--aviso:#b8860b}
 body{font:16px/1.5 system-ui,sans-serif;max-width:60rem;margin:0 auto;padding:1rem}
-h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem}
+h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem}h3{font-size:1.05rem;margin:0 0 .5rem}h4{margin:0 0 .25rem;font-size:.95rem}
 .aviso{border:2px solid var(--aviso);border-radius:8px;padding:.75rem 1rem}.aviso ul{margin:.25rem 0;padding-left:1.2rem}
 .tabela{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
 th,td{border-bottom:1px solid var(--linha);padding:.4rem .5rem;text-align:left;white-space:nowrap}
 .fraco{color:var(--fraco);font-size:.9rem}.atraso{color:#c0392b;font-weight:700}
+.jogo{border:1px solid var(--linha);border-radius:8px;padding:.75rem;margin:.75rem 0}
+.metades{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.metades ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.colunas{display:flex;gap:.5rem;margin:.25rem 0}.colunas span{border:1px solid var(--linha);border-radius:6px;padding:.25rem .9rem;color:var(--fraco)}
+.colunas .on{border:2px solid currentColor;color:inherit;font-weight:700;font-size:1.2rem}
+.selo{display:inline-block;border-radius:999px;border:1px solid;padding:0 .6rem;font-size:.85rem}
+.alta{color:#1e8449}.media{color:var(--aviso)}.baixa{color:#c0392b}
+.final p{margin:.25rem 0}.final td,.final th{padding:.2rem .4rem;font-size:.9rem}
+.divergencia{color:var(--aviso);font-weight:700;font-size:.9rem}
+@media (max-width:40rem){.metades{grid-template-columns:1fr}.final{order:-1}}
