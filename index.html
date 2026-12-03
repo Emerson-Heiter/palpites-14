@@ -23,6 +23,14 @@
 <tr><td>Mercado</td><td>—</td><td>—</td></tr>
 <tr><td>Sempre o mandante</td><td>—</td><td>—</td></tr>
 <tr><td>Palpite original (até o concurso 1287)</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h2>Desempenho histórico do modelo</h2>
+<p>O modelo acertou a coluna em cerca de <strong>52%</strong> de 4.909 partidas, de 01/07/2025 a 02/12/2026, em 10 competições (ligas europeias, Brasileirão e Champions League), sem usar odds.</p>
+<div class="tabela"><table><thead><tr><th>Previsor, nas mesmas partidas</th><th>Acerto da coluna</th><th>Erro (log loss, menor é melhor)</th></tr></thead>
+<tbody><tr><td>Modelo atual (combinado de fatores)</td><td>51,9%</td><td>0,992</td></tr>
+<tr><td>Modelo anterior (v1.1)</td><td>51,7%</td><td>1,002</td></tr>
+<tr><td>Taxa-base</td><td>44,4%</td><td>1,069</td></tr>
+<tr><td>Sempre o mandante</td><td>44,4%</td><td>2,571</td></tr></tbody></table></div>
+<p class="fraco">A vantagem sobre o modelo anterior é pequena. “Sempre o mandante” conta como 98% de certeza, por isso o erro alto. A Loteca inclui jogos fora dessa base (outras competições e campo neutro), para os quais esse número não vale. Acerto passado não garante acerto futuro.</p>
 <h2>Saídas de gols publicadas</h2>
 <div class="tabela"><table><thead><tr><th>Saída</th><th>Acertos</th></tr></thead>
 <tbody><tr><td>Mais/menos de 2,5 gols</td><td>—</td></tr>
