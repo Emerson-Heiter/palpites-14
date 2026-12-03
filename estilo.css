@@ -13,4 +13,7 @@ th,td{border-bottom:1px solid var(--linha);padding:.4rem .5rem;text-align:left;w
 .alta{color:#1e8449}.media{color:var(--aviso)}.baixa{color:#c0392b}
 .final p{margin:.25rem 0}.final td,.final th{padding:.2rem .4rem;font-size:.9rem}
 .divergencia{color:var(--aviso);font-weight:700;font-size:.9rem}
+.experimental{color:var(--fraco);border-style:dashed}
+details{margin:1rem 0}summary{cursor:pointer}
+footer{margin-top:2rem;border-top:1px solid var(--linha);padding-top:.5rem}
 @media (max-width:40rem){.metades{grid-template-columns:1fr}.final{order:-1}}
